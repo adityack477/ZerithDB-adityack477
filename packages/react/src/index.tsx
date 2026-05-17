@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import React, { createContext, useContext, useEffect, useState, useMemo } from "react";
 import { createApp } from "zerithdb-sdk";
 import type { ZerithDBApp, ZerithDBConfig, QueryFilter } from "zerithdb-sdk";
@@ -145,3 +146,11 @@ export function useAuth() {
 
   return { identity, signIn, signOut };
 }
+=======
+export { ZerithContext, ZerithProvider } from "./context";
+export type { ZerithProviderProps } from "./context";
+export { useZerith } from "./useZerith";
+export { useQuery } from "./useQuery";
+export { useSync } from "./useSync";
+export { useAuth } from "./useAuth";
+>>>>>>> upstream/main
