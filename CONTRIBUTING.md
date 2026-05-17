@@ -106,20 +106,11 @@ pnpm --filter zerithdb-sdk dev
 
 ### 1. Find or Create an Issue
 
-<<<<<<< HEAD
-- Browse
-  [`good-first-issue`](https://github.com/Zerith-Labs/ZerithDB/issues?q=label%3Agood-first-issue) or
-  [`help-wanted`](https://github.com/Zerith-Labs/ZerithDB/issues?q=label%3Ahelp-wanted).
-- For features, open a Discussion before writing code.
-- Comment `/assign` to automatically claim an issue. Use `/unassign` if you can no longer work on
-  it.
-=======
 - Browse [`good-first-issue`](https://github.com/Zerith-Labs/ZerithDB/issues?q=label%3Agood-first-issue) for beginner-friendly tasks.
 - Browse [`help-wanted`](https://github.com/Zerith-Labs/ZerithDB/issues?q=label%3Ahelp-wanted) for higher priority tasks.
 - For new features, open a **Discussion** before writing code.
 - Comment `/assign` on an issue to claim it. Use `/unassign` if you can no longer work on it.
 - **Do not open a PR without a linked issue** — it will be closed.
->>>>>>> upstream/main
 
 ### 2. Create a Branch
 

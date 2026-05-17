@@ -4,9 +4,7 @@ import { verify, type JwtPayload } from "jsonwebtoken";
 
 const PORT = parseInt(process.env["PORT"] ?? "4000", 10);
 const HOST = process.env["HOST"] ?? "0.0.0.0";
-<<<<<<< HEAD
 const JWT_SECRET = process.env["JWT_SECRET"] ?? "";
-=======
 type LogLevel = "debug" | "info" | "warn" | "error";
 
 const validLogLevels: LogLevel[] = ["debug", "info", "warn", "error"];
@@ -43,7 +41,6 @@ const logger = {
     if (shouldLog("error")) console.error(...args);
   },
 };
->>>>>>> upstream/main
 const SERVER_START_TIME = Date.now();
 
 // ─── Shared room state ──────────────────────────────────────────────────────
